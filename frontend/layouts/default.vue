@@ -1,6 +1,8 @@
 <template>
-  <div>
+  <div class="padding-def font-paratype">
+    <Navbar />
     <slot />
+    <Footer />
   </div>
 </template>
 
