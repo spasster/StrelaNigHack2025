@@ -8,7 +8,7 @@ Built at Technostrelka 2025 (Neimark case, dormitory platform). The team took 1s
 
 - Registration and login with JWT (access and refresh tokens), Cloudflare Turnstile on the forms.
 - Room catalog with seat counts, occupancy and gender restrictions.
-- Check-in: a resident fills in a check-in form, an admin assigns or unassigns a room. A check-in can be created together with a bill, and a QR code page (`/check/[token]`) opens a check-in record.
+- Check-in: a resident fills in a check-in form, an admin assigns or unassigns a room. A check-in can be created together with a bill. The frontend has a token page (`/check/[token]`) and a QR code library.
 - Interactive room map and furniture editor on a Konva canvas: add, move and delete furniture.
 - Bills and payments: rent bills with start and end dates, subscription periods, payment records, Robokassa payment link.
 - Appeals from residents with a category, description and an image, with statuses for the admin.
