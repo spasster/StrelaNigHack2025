@@ -32,7 +32,7 @@ Built at Technostrelka 2025 (Neimark case, dormitory platform). The team took 1s
 
 ## Getting started
 
-Backend (needs PostgreSQL; database settings are in `backend/backend/settings.py`, host from `DB_HOST`):
+Backend (needs PostgreSQL; database settings are in `backend/backend/settings.py`; host from `DB_HOST`, password from `POSTGRES_PASSWORD`, Django key from `DJANGO_SECRET_KEY`, Robokassa credentials from `ROBOKASSA_LOGIN` and `ROBOKASSA_TEST_PASSWORD_1`):
 
 ```bash
 cd backend
