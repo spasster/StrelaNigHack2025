@@ -1,9 +1,10 @@
 import decimal
+import os
 import hashlib
 from urllib import parse
 
-merchant_login = "***REMOVED***"
-merchant_test_password_1 = "***REMOVED***"
+merchant_login = os.getenv("ROBOKASSA_LOGIN", "")
+merchant_test_password_1 = os.getenv("ROBOKASSA_TEST_PASSWORD_1", "")
 
 
 def calculate_signature(*args) -> str:

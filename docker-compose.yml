@@ -31,7 +31,7 @@ services:
     environment:
       - POSTGRES_DB=Strela2025
       - POSTGRES_USER=postgres
-      - POSTGRES_PASSWORD=***REMOVED***
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-postgres}
     volumes:
       - postgres_data:/var/lib/postgresql/data
     networks:
